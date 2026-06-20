@@ -9,6 +9,9 @@
   <meta property="og:title" content="The Regulation Guide — Free Download" />
   <meta property="og:description" content="Why you snap, shut down and can't switch off — and the science-backed system to change it. Free download." />
   <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet" />
 
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -17,8 +20,8 @@
       --dark:       #0A0A0A;
       --dark2:      #1A1A1A;
       --dark3:      #2D2D2D;
-      --gold:       #C9A96E;
-      --gold-light: #E8D5B0;
+      --gold:       #2ECC71;
+      --gold-light: #A8F0C6;
       --white:      #FFFFFF;
       --off-white:  #F8F7F4;
       --grey:       #888888;
@@ -28,7 +31,7 @@
     html { scroll-behavior: smooth; }
 
     body {
-      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      font-family: 'Inter', sans-serif;
       background: var(--dark);
       color: var(--white);
       line-height: 1.6;
@@ -41,7 +44,7 @@
       display: flex; align-items: center; justify-content: space-between;
       padding: 20px 48px;
       background: rgba(10,10,10,0.95);
-      border-bottom: 1px solid rgba(201,169,110,0.15);
+      border-bottom: 1px solid rgba(46,204,113,0.15);
       backdrop-filter: blur(8px);
     }
     .nav-brand {
@@ -68,7 +71,7 @@
     .hero::before {
       content: '';
       position: absolute; inset: 0;
-      background: radial-gradient(ellipse at 70% 50%, rgba(201,169,110,0.04) 0%, transparent 70%);
+      background: radial-gradient(ellipse at 70% 50%, rgba(46,204,113,0.04) 0%, transparent 70%);
       pointer-events: none;
     }
     .hero-label {
@@ -81,17 +84,23 @@
       background: var(--gold);
     }
     .hero h1 {
-      font-size: clamp(42px, 7vw, 88px);
-      font-weight: 800; line-height: 1.0;
-      letter-spacing: -0.02em;
-      max-width: 900px;
-      margin-bottom: 16px;
+      font-size: clamp(13px, 1.4vw, 17px);
+      font-weight: 400; line-height: 1.8;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      max-width: 700px;
+      margin-bottom: 32px;
+      color: var(--white);
+      font-family: 'Courier New', Courier, monospace;
     }
     .hero h1 span { color: var(--gold); }
     .hero-sub {
-      font-size: clamp(16px, 2.2vw, 22px);
-      color: var(--grey); max-width: 580px;
-      margin-bottom: 48px; line-height: 1.6;
+      font-size: clamp(13px, 1.3vw, 15px);
+      color: var(--grey); max-width: 520px;
+      margin-bottom: 48px; line-height: 1.9;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      font-family: 'Courier New', Courier, monospace;
     }
     .hero-actions { display: flex; gap: 16px; flex-wrap: wrap; }
     .btn-primary {
@@ -103,7 +112,7 @@
     }
     .btn-primary:hover { opacity: 0.88; }
     .btn-ghost {
-      border: 1px solid rgba(201,169,110,0.4); color: var(--gold-light);
+      border: 1px solid rgba(46,204,113,0.4); color: var(--gold-light);
       padding: 16px 36px; border-radius: 2px;
       font-size: 13px; font-weight: 400; letter-spacing: 1.5px;
       text-transform: uppercase; text-decoration: none;
@@ -288,7 +297,7 @@
     }
     .ba-col { padding: 36px 32px; }
     .ba-before { background: var(--dark); }
-    .ba-after { background: rgba(201,169,110,0.08); border: 1px solid rgba(201,169,110,0.2); }
+    .ba-after { background: rgba(46,204,113,0.08); border: 1px solid rgba(46,204,113,0.2); }
     .ba-label {
       font-size: 10px; letter-spacing: 3px; text-transform: uppercase;
       margin-bottom: 24px;
@@ -351,7 +360,7 @@
     }
     .form-badge {
       display: inline-block;
-      background: rgba(201,169,110,0.12); border: 1px solid rgba(201,169,110,0.3);
+      background: rgba(46,204,113,0.12); border: 1px solid rgba(46,204,113,0.3);
       color: var(--gold); font-size: 11px; letter-spacing: 2px;
       text-transform: uppercase; padding: 8px 20px;
       margin-bottom: 32px;
@@ -393,8 +402,8 @@
     }
     .form-success {
       display: none; padding: 36px 28px;
-      background: rgba(201,169,110,0.06);
-      border: 1px solid rgba(201,169,110,0.25);
+      background: rgba(46,204,113,0.06);
+      border: 1px solid rgba(46,204,113,0.25);
       text-align: center;
     }
     .form-success h3 { color: var(--white); margin-bottom: 10px; font-size: 24px; font-weight: 700; }
@@ -447,10 +456,10 @@
   <!-- HERO -->
   <section class="hero">
     <div class="hero-label">Free Guide — Nervous System Regulation</div>
-    <h1>You're Not<br/>Broken.<br/>You're <span>Unregulated.</span></h1>
+    <h1><span>Regulation Guide</span><br/>Why you snap, shut down<br/>and can't switch off.</h1>
     <p class="hero-sub">
-      The Regulation Guide — a complete, science-backed nervous system framework
-      for men who snap, shut down, and can't switch off.
+      Science-backed. Plain language. No jargon.<br/>
+      Built for men. Free to download.
     </p>
     <div class="hero-actions">
       <a href="#download" class="btn-primary">Download Free</a>
@@ -481,12 +490,7 @@
 
   <!-- PAIN -->
   <section class="pain">
-    <div class="section-label">The Problem</div>
-    <h2>Sound familiar?</h2>
-    <p class="pain-intro">
-      Most men managing anger, burnout or emotional numbness aren't dealing with a character flaw.
-      They're dealing with a nervous system nobody ever taught them to regulate.
-    </p>
+    <h2>Look familiar?</h2>
     <div class="pain-grid">
       <div class="pain-item">
         <div class="pain-item-icon">01</div>
@@ -521,158 +525,12 @@
     </div>
   </section>
 
-  <!-- QUOTE -->
-  <div class="quote-break">
-    <blockquote>
-      "Not willpower. Not weakness. Not who you are.<br/>
-      A nervous system running a programme it learned once — and never updated."
-    </blockquote>
-    <cite>The Regulation Guide</cite>
-  </div>
-
-  <!-- BOOK PREVIEW -->
-  <section class="preview" id="what-is-it">
-    <div>
-      <div class="book-cover">
-        <div class="book-badge">Free Download</div>
-        <div class="book-brand">Regulation.app</div>
-        <div class="book-title-pre">THE</div>
-        <div class="book-title">REGULATION<br/>GUIDE</div>
-        <div class="book-rule"></div>
-        <div class="book-subtitle">Why You Snap, Shut Down<br/>and Can't Switch Off</div>
-        <div class="book-tagline">A complete nervous system framework for men who are tired of managing the symptoms and want to fix the cause.</div>
-      </div>
-    </div>
-    <div class="preview-content">
-      <div class="section-label">What You're Getting</div>
-      <h2>A complete framework. Not just information.</h2>
-      <p>
-        This isn't another list of breathing tips. The Regulation Guide gives you the science behind
-        why you react the way you do — in plain language — and then a practical, daily system to change it.
-        Built specifically for men. No therapy-speak. No jargon.
-      </p>
-      <ul class="contents-list">
-        <li>The neuroscience of why you snap, shut down and can't switch off</li>
-        <li>The 5-Step Anger Reset Protocol — for the pre-snap window</li>
-        <li>The Shutdown Recovery Sequence — for emotional withdrawal</li>
-        <li>The Daily Regulation System (morning, midday, evening)</li>
-        <li>The 30-Day Reset Plan — week by week from where you are now</li>
-        <li>Trigger Tracker, Evening Journal and Anger Reset Worksheets</li>
-        <li>30-Day Habit Tracker and 4 Weekly Progress Check-ins</li>
-        <li>Quick Reference Guide — all tools at a glance</li>
-      </ul>
-      <a href="#download" class="btn-primary">Get Free Access</a>
-    </div>
-  </section>
-
-  <!-- TRANSFORMATION -->
-  <section class="transform">
-    <div class="section-label">The Outcome</div>
-    <h2>What changes when your nervous system does</h2>
-    <p class="transform-intro">
-      Regulation isn't about becoming a different person. It's about having the space between what happens and how you respond — and what becomes possible in that space.
-    </p>
-    <div class="before-after">
-      <div class="ba-col ba-before">
-        <div class="ba-label">Before</div>
-        <ul class="ba-list">
-          <li>Snapping at people who don't deserve it</li>
-          <li>Going cold when you want to connect</li>
-          <li>Lying awake with a brain that won't stop</li>
-          <li>Managing with alcohol, work or scrolling</li>
-          <li>Reacting before you've even thought</li>
-          <li>Feeling like you can't trust yourself</li>
-        </ul>
-      </div>
-      <div class="ba-col ba-after">
-        <div class="ba-label">After</div>
-        <ul class="ba-list">
-          <li>Catching yourself before you react</li>
-          <li>Staying present in difficult conversations</li>
-          <li>A body that actually lets go at night</li>
-          <li>Natural ways to come down from stress</li>
-          <li>Responding from choice, not reaction</li>
-          <li>Beginning to trust yourself again</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- CHAPTERS -->
-  <section class="inside">
-    <div class="section-label">Inside the Guide</div>
-    <h2>11 chapters. Built to be used, not just read.</h2>
-    <p class="inside-intro">
-      Every chapter includes plain-language science, real examples, and practical exercises you can use the same day.
-    </p>
-    <div class="chapters-grid">
-      <div class="chapter-card">
-        <div class="chapter-num">Chapter 01</div>
-        <div class="chapter-title">Your Nervous System in Plain English</div>
-        <div class="chapter-desc">The accelerator, the brake, the window of tolerance, and why the 90-second rule changes everything.</div>
-      </div>
-      <div class="chapter-card">
-        <div class="chapter-num">Chapter 02</div>
-        <div class="chapter-title">Why You Snap</div>
-        <div class="chapter-desc">The amygdala hijack, the cup analogy, and the early warning signals most men miss completely.</div>
-      </div>
-      <div class="chapter-card">
-        <div class="chapter-num">Chapter 03</div>
-        <div class="chapter-title">Why You Shut Down</div>
-        <div class="chapter-desc">The three nervous system states, the freeze-anger cycle, and why going cold isn't weakness.</div>
-      </div>
-      <div class="chapter-card">
-        <div class="chapter-num">Chapter 04</div>
-        <div class="chapter-title">Why You Can't Switch Off</div>
-        <div class="chapter-desc">The threat scanner, hypervigilance, and why your mind races at night when your body is exhausted.</div>
-      </div>
-      <div class="chapter-card">
-        <div class="chapter-num">Chapter 05</div>
-        <div class="chapter-title">Where The Pattern Started</div>
-        <div class="chapter-desc">How your nervous system learned this — and why that means it can learn something different.</div>
-      </div>
-      <div class="chapter-card">
-        <div class="chapter-num">Chapter 06</div>
-        <div class="chapter-title">The Six Mistakes</div>
-        <div class="chapter-desc">What keeps men stuck — including why willpower, suppression and one-tool approaches always fail.</div>
-      </div>
-      <div class="chapter-card">
-        <div class="chapter-num">Chapter 07</div>
-        <div class="chapter-title">The Physiological Sigh</div>
-        <div class="chapter-desc">Stanford's fastest-known method to reduce physiological stress in real time. Free. Always available. 60 seconds.</div>
-      </div>
-      <div class="chapter-card">
-        <div class="chapter-num">Chapter 08</div>
-        <div class="chapter-title">The Daily Regulation System</div>
-        <div class="chapter-desc">Morning protocol, midday reset, evening wind-down. The daily system that lowers your baseline.</div>
-      </div>
-      <div class="chapter-card">
-        <div class="chapter-num">Chapter 09</div>
-        <div class="chapter-title">The Anger Reset Protocol</div>
-        <div class="chapter-desc">The 5-step in-the-moment reset for the pre-snap window — built to be practiced before you need it.</div>
-      </div>
-      <div class="chapter-card">
-        <div class="chapter-num">Chapter 10</div>
-        <div class="chapter-title">The Shutdown Recovery Protocol</div>
-        <div class="chapter-desc">The reactivation sequence for coming out of freeze — walk, cold, hum, orient, contact.</div>
-      </div>
-      <div class="chapter-card">
-        <div class="chapter-num">Chapter 11</div>
-        <div class="chapter-title">Long-Term Habits</div>
-        <div class="chapter-desc">The six daily habits that change your nervous system baseline over 6–8 weeks.</div>
-      </div>
-    </div>
-  </section>
 
   <!-- DOWNLOAD FORM -->
   <section id="download">
     <div class="form-wrap">
-      <div class="form-badge">Free Download — No Catch</div>
-      <h2>Get The Regulation Guide Now</h2>
-      <p>
-        Enter your name and email below. We'll send the guide directly to your inbox —
-        free, instantly, no spam. One email. Your guide. Done.
-      </p>
+      <h2>Get the guide. Free.</h2>
+      <p>Your inbox. Instantly. No spam.</p>
 
       <form class="email-form" id="downloadForm" novalidate>
         <input type="text" id="firstName" name="firstName" placeholder="Your first name" required />
